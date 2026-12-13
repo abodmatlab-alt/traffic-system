@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+opencv-python-headless>=4.10.0
+pandas
+plotly
+numpy
