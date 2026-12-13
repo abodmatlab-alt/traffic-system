@@ -1,6 +1,7 @@
 streamlit
 ultralytics
 opencv-python-headless>=4.10.0
+lap
 pandas
 plotly
 numpy
